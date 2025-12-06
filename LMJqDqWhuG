@@ -1,0 +1,15 @@
+```python
+import random
+
+print("Welcome to the random number generator!")
+max_num = int(input("Enter the maximum number you want to generate: "))
+num_list = []
+
+for i in range(10):
+    rand_num = random.randint(1, max_num)
+    num_list.append(rand_num)
+
+print("Here are 10 random numbers: ")
+for num in num_list:
+    print(num)
+```
